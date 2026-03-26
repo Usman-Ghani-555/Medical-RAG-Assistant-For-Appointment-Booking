@@ -1,0 +1,360 @@
+[
+  {
+    "name": "Dr. Ahmed Khan",
+    "specialization": "Cardiologist",
+    "symptoms": ["chest pain", "heart issue", "shortness of breath"],
+    "days": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+    "time": "10:00-14:00"
+  },
+  {
+    "name": "Dr. Sara Ali",
+    "specialization": "Dermatologist",
+    "symptoms": ["skin rash", "acne", "itching"],
+    "days": ["Tuesday", "Thursday"],
+    "time": "15:00-19:00"
+  },
+  {
+        "name": "Dr. John Smith",
+        "specialization": "Pediatrician",
+        "symptoms": ["fever", "cough", "cold", "child illness"],
+        "days": ["Monday", "Wednesday", "Friday"],
+        "time": "09:00-13:00"
+    },
+    {
+        "name": "Dr. Emily Davis",
+        "specialization": "Neurologist",
+        "symptoms": ["headache", "dizziness", "seizures"],
+        "days": ["Wednesday", "Friday"],
+        "time": "11:00-15:00"
+    },
+    {
+        "name": "Dr. Michael Brown",
+        "specialization": "Orthopedic Surgeon",
+        "symptoms": ["bone fracture", "joint pain", "arthritis"],
+        "days": ["Monday", "Thursday"],
+        "time": "12:00-16:00"
+    },
+    {              
+        "name": "Dr. Linda Wilson",
+        "specialization": "Gynecologist",
+        "symptoms": ["menstrual issues", "pregnancy care", "PCOS"],
+        "days": ["Tuesday", "Friday"],
+        "time": "10:00-14:00"
+    },
+    {
+        "name": "Dr. Robert Taylor",
+        "specialization": "ENT Specialist",
+        "symptoms": ["ear pain", "sinus infection", "throat issues"],
+        "days": ["Monday", "Wednesday"],
+        "time": "14:00-18:00"
+    },
+    {
+        "name": "Dr. Jessica Martinez",
+        "specialization": "Psychiatrist",
+        "symptoms": ["anxiety", "depression", "mood disorders"],
+        "days": ["Thursday", "Friday"],
+        "time": "09:00-13:00"
+    },
+    {
+        "name": "Dr. William Garcia",
+        "specialization": "General Practitioner",
+        "symptoms": ["flu", "allergies", "general check-up"],
+        "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "time": "08:00-12:00"
+    },
+    {
+        "name": "Dr. Elizabeth Lee",
+        "specialization": "Endocrinologist",
+        "symptoms": ["diabetes", "thyroid issues", "hormonal imbalance"],
+        "days": ["Tuesday", "Thursday"],
+        "time": "13:00-17:00"
+    },
+    {
+        "name": "Dr. David Harris",
+        "specialization": "Gastroenterologist",
+        "symptoms": ["stomach pain", "acid reflux", "IBS"],
+        "days": ["Wednesday", "Friday"],
+        "time": "10:00-14:00"
+    },
+    {
+        "name": "Dr. Susan Clark",
+        "specialization": "Ophthalmologist",
+        "symptoms": ["vision problems", "eye infection", "glaucoma"],
+        "days": ["Monday", "Thursday"],
+        "time": "09:00-13:00"
+    },
+    {
+        "name": "Dr. James Rodriguez",
+        "specialization": "Pulmonologist",
+        "symptoms": ["asthma", "bronchitis", "lung infection"],
+        "days": ["Tuesday", "Friday"],
+        "time": "11:00-15:00"
+    },
+    {
+        "name": "Dr. Patricia Lewis",
+        "specialization": "Rheumatologist",
+        "symptoms": ["autoimmune diseases", "joint pain", "lupus"],
+        "days": ["Wednesday", "Thursday"],
+        "time": "12:00-16:00"
+    },
+    {
+        "name": "Dr. Charles Walker",
+        "specialization": "Urologist",
+        "symptoms": ["urinary issues", "kidney stones", "prostate problems"],
+        "days": ["Monday", "Friday"],
+        "time": "10:00-14:00"
+    },
+    {
+        "name": "Dr. Barbara Hall",
+        "specialization": "Oncologist",
+        "symptoms": ["cancer treatment", "tumor management", "chemotherapy"],
+        "days": ["Tuesday", "Thursday"],
+        "time": "09:00-13:00"
+    },
+    {
+        "name": "Dr. Steven Allen",
+        "specialization": "Hematologist",
+        "symptoms": ["anemia", "bleeding disorders", "blood cancers"],
+        "days": ["Wednesday", "Friday"],
+        "time": "14:00-18:00"
+    },
+    {
+        "name": "Dr. Jennifer Young",
+        "specialization": "Allergist",
+        "symptoms": ["allergic reactions", "asthma", "eczema"],
+        "days": ["Monday", "Thursday"],
+        "time": "08:00-12:00"
+    },
+    {
+        "name": "Dr. Daniel King",
+        "specialization": "Infectious Disease Specialist",
+        "symptoms": ["fever", "infection", "contagious diseases"],
+        "days": ["Tuesday", "Friday"],
+        "time": "13:00-17:00"
+    },
+    {
+        "name": "Dr. Nancy Wright",
+        "specialization": "Nephrologist",
+        "symptoms": ["kidney disease", "renal failure", "hypertension"],
+        "days": ["Wednesday", "Thursday"],
+        "time": "10:00-14:00"
+    },
+    {
+        "name": "Dr. Mark Scott",
+        "specialization": "Geriatrician",
+        "symptoms": ["aging issues", "dementia", "mobility problems"],
+        "days": ["Monday", "Friday"],
+        "time": "09:00-13:00"
+    },
+    {
+        "name": "Dr. Lisa Green",
+        "specialization": "Physical Therapist",
+        "symptoms": ["rehabilitation", "physical therapy", "muscle pain"],
+        "days": ["Tuesday", "Thursday"],
+        "time": "14:00-18:00"
+    },
+    {
+        "name": "Dr. Kevin Adams",
+        "specialization": "Cardiothoracic Surgeon",
+        "symptoms": ["heart surgery", "lung surgery", "thoracic issues"],
+        "days": ["Monday", "Wednesday"],
+        "time": "12:00-16:00"
+    },
+    {
+        "name": "Dr. Michelle Baker",
+        "specialization": "Endodontist",
+        "symptoms": ["root canal", "tooth pain", "dental issues"],
+        "days": ["Tuesday", "Friday"],
+        "time": "10:00-14:00"
+    },
+    {
+        "name": "Dr. Brian Nelson",
+        "specialization": "Orthodontist",
+        "symptoms": ["braces", "teeth alignment", "dental correction"],
+        "days": ["Wednesday", "Thursday"],
+        "time": "09:00-13:00"
+    },
+    {
+        "name": "Dr. Karen Carter",
+        "specialization": "Periodontist",
+        "symptoms": ["gum disease", "periodontal issues", "dental health"],
+        "days": ["Monday", "Friday"],
+        "time": "11:00-15:00"
+    },
+    {
+        "name": "Dr. Jason Mitchell",
+        "specialization": "Prosthodontist",
+        "symptoms": ["dental prosthetics", "tooth replacement", "dental restoration"],
+        "days": ["Tuesday", "Thursday"],
+        "time": "08:00-12:00"
+    },
+    {
+        "name": "Dr. Emily Roberts",
+        "specialization": "Pediatric Dentist",
+        "symptoms": ["child dental care", "tooth decay", "dental check-up"],
+        "days": ["Wednesday", "Friday"],
+        "time": "10:00-14:00"
+    },
+    {
+        "name": "Dr. Matthew Turner",
+        "specialization": "Oral Surgeon",
+        "symptoms": ["tooth extraction", "jaw surgery", "oral trauma"],
+        "days": ["Monday", "Thursday"],
+        "time": "13:00-17:00"
+    },
+    {
+        "name": "Dr. Laura Phillips",
+        "specialization": "Cosmetic Dentist",
+        "symptoms": ["teeth whitening", "veneers", "smile makeover"],
+        "days": ["Tuesday", "Friday"],
+        "time": "09:00-13:00"
+    },
+    {
+        "name": "Dr. Andrew Campbell",
+        "specialization": "Dental Hygienist",
+        "symptoms": ["dental cleaning", "oral hygiene", "gum care"],
+        "days": ["Wednesday", "Thursday"],
+        "time": "08:00-12:00"
+    },
+    {
+        "name": "Dr. Stephanie Evans",
+        "specialization": "Oral Pathologist",
+        "symptoms": ["oral lesions", "mouth ulcers", "oral cancer screening"],
+        "days": ["Monday", "Friday"],
+        "time": "10:00-14:00"
+    },
+    {
+        "name": "Dr. Ryan Baker",
+        "specialization": "Oral Radiologist",
+        "symptoms": ["dental X-rays", "oral imaging", "diagnostic radiology"],
+        "days": ["Tuesday", "Thursday"],
+        "time": "11:00-15:00"
+    },
+    {
+        "name": "Dr. Olivia Wilson",
+        "specialization": "Oral Medicine Specialist",
+        "symptoms": ["oral diseases", "mouth pain", "oral health management"],
+        "days": ["Wednesday", "Friday"],
+        "time": "09:00-13:00"
+    },
+    {
+        "name": "Dr. Benjamin Lee",
+        "specialization": "Oral and Maxillofacial Surgeon",
+        "symptoms": ["facial trauma", "jaw surgery", "oral reconstruction"],
+        "days": ["Monday", "Thursday"],
+        "time": "12:00-16:00"
+    },
+    {
+        "name": "Dr. Sophia Martinez",
+        "specialization": "Oral and Maxillofacial Radiologist",
+        "symptoms": ["facial X-rays", "maxillofacial imaging", "diagnostic radiology"],
+        "days": ["Tuesday", "Friday"],
+        "time": "10:00-14:00"
+    },
+    {
+        "name": "Dr. Alexander Davis",
+        "specialization": "Oral and Maxillofacial Pathologist",
+        "symptoms": ["oral lesions", "facial tumors", "pathological diagnosis"],
+        "days": ["Wednesday", "Thursday"],
+        "time": "11:00-15:00"
+    },
+    {
+        "name": "Dr. Isabella Garcia",
+        "specialization": "Oral and Maxillofacial Prosthodontist",
+        "symptoms": ["facial prosthetics", "maxillofacial rehabilitation", "prosthetic design"],
+        "days": ["Monday", "Friday"],
+        "time": "09:00-13:00"
+    },
+    {
+        "name": "Dr. Ethan Wilson",
+        "specialization": "Oral and Maxillofacial Anesthesiologist",
+        "symptoms": ["anesthesia management", "sedation", "pain control"],
+        "days": ["Tuesday", "Thursday"],
+        "time": "08:00-12:00"
+    },
+    {
+        "name": "Dr. Mia Anderson",
+        "specialization": "Oral and Maxillofacial Radiologist",
+        "symptoms": ["facial X-rays", "maxillofacial imaging", "diagnostic radiology"],
+        "days": ["Wednesday", "Friday"],
+        "time": "10:00-14:00"
+    },
+    {
+        "name": "Dr. Noah Thomas",
+        "specialization": "Oral and Maxillofacial Pathologist",
+        "symptoms": ["oral lesions", "facial tumors", "pathological diagnosis"],
+        "days": ["Monday", "Thursday"],
+        "time": "11:00-15:00"
+    },
+    {
+        "name": "Dr. Ava Jackson",
+        "specialization": "Oral and Maxillofacial Prosthodontist",
+        "symptoms": ["facial prosthetics", "maxillofacial rehabilitation", "prosthetic design"],
+        "days": ["Tuesday", "Friday"],
+        "time": "09:00-13:00"
+    },
+    {
+        "name": "Dr. Liam White",
+        "specialization": "Oral and Maxillofacial Anesthesiologist",
+        "symptoms": ["anesthesia management", "sedation", "pain control"],
+        "days": ["Wednesday", "Thursday"],
+        "time": "08:00-12:00"
+    },
+    {
+        "name": "Dr. Emma Harris",
+        "specialization": "Oral and Maxillofacial Radiologist",
+        "symptoms": ["facial X-rays", "maxillofacial imaging", "diagnostic radiology"],
+        "days": ["Monday", "Friday"],
+        "time": "10:00-14:00"
+    },
+    {
+        "name": "Dr. James Clark",
+        "specialization": "Oral and Maxillofacial Pathologist",
+        "symptoms": ["oral lesions", "facial tumors", "pathological diagnosis"],
+        "days": ["Tuesday", "Thursday"],
+        "time": "11:00-15:00"
+    },
+    {
+        "name": "Dr. Sophia Lewis",
+        "specialization": "Oral and Maxillofacial Prosthodontist",
+        "symptoms": ["facial prosthetics", "maxillofacial rehabilitation", "prosthetic design"],
+        "days": ["Wednesday", "Friday"],
+        "time": "09:00-13:00"
+    },
+    {
+        "name": "Dr. Benjamin Walker",
+        "specialization": "Oral and Maxillofacial Anesthesiologist",
+        "symptoms": ["anesthesia management", "sedation", "pain control"],
+        "days": ["Monday", "Thursday"],
+        "time": "08:00-12:00"
+    },
+    {
+        "name": "Dr. Olivia Hall",
+        "specialization": "Oral and Maxillofacial Radiologist",
+        "symptoms": ["facial X-rays", "maxillofacial imaging", "diagnostic radiology"],
+        "days": ["Tuesday", "Friday"],
+        "time": "10:00-14:00"
+    },
+    {
+        "name": "Dr. William Allen",
+        "specialization": "Oral and Maxillofacial Pathologist",
+        "symptoms": ["oral lesions", "facial tumors", "pathological diagnosis"],
+        "days": ["Wednesday", "Thursday"],
+        "time": "11:00-15:00"
+    },
+    {
+        "name": "Dr. Ava Young",
+        "specialization": "Oral and Maxillofacial Prosthodontist",
+        "symptoms": ["facial prosthetics", "maxillofacial rehabilitation", "prosthetic design"],
+        "days": ["Monday", "Friday"],
+        "time": "09:00-13:00"
+    },
+    {
+        "name": "Dr. Noah King",
+        "specialization": "Oral and Maxillofacial Anesthesiologist",
+        "symptoms": ["anesthesia management", "sedation", "pain control"],
+        "days": ["Tuesday", "Thursday"],
+        "time": "08:00-12:00"
+    }   
+
+]
